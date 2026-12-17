@@ -46,14 +46,14 @@
                             "id": "node-1796380706230-283",
                             "name": "مرجع",
                             "role": "الجيل الذكوري (7)",
-                            "themeIndex": 4,
+                            "themeIndex": 0,
                             "collapsed": false,
                             "children": [
                               {
                                 "id": "node-1796380716648-160",
                                 "name": "محمد",
                                 "role": "الجيل الذكوري (8)",
-                                "themeIndex": 1,
+                                "themeIndex": 3,
                                 "collapsed": true,
                                 "children": [
                                   {
