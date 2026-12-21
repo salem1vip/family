@@ -53,14 +53,14 @@
                                 "id": "node-1796380716648-160",
                                 "name": "محمد",
                                 "role": "الجيل الذكوري (8)",
-                                "themeIndex": 3,
+                                "themeIndex": 1,
                                 "collapsed": false,
                                 "children": [
                                   {
                                     "id": "node-1796380728416-82",
                                     "name": "علي",
                                     "role": "الجيل الذكوري (9)",
-                                    "themeIndex": 4,
+                                    "themeIndex": 0,
                                     "collapsed": true,
                                     "children": [
                                       {
@@ -1657,7 +1657,7 @@
                                     "name": "ال مسفر",
                                     "role": "الجيل الذكوري (9)",
                                     "note": "",
-                                    "themeIndex": 4,
+                                    "themeIndex": 0,
                                     "collapsed": false,
                                     "children": []
                                   },
@@ -1666,7 +1666,7 @@
                                     "name": "ال مرزوق",
                                     "role": "الجيل الذكوري (9)",
                                     "note": "",
-                                    "themeIndex": 4,
+                                    "themeIndex": 1,
                                     "collapsed": false,
                                     "children": []
                                   },
