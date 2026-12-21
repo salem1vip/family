@@ -601,7 +601,7 @@
                                         "name": "محمد",
                                         "role": "الجيل الذكوري (10)",
                                         "themeIndex": 1,
-                                        "collapsed": true,
+                                        "collapsed": false,
                                         "children": [
                                           {
                                             "id": "node-1796381241496-2-0-731",
