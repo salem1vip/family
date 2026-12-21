@@ -1740,5 +1740,5 @@
       }
     ]
   },
-  "treeShape": "compact"
+  "treeShape": "bottomup"
 }
