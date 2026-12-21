@@ -12,35 +12,35 @@
         "name": "وعيل",
         "role": "الابن",
         "themeIndex": 1,
-        "collapsed": true,
+        "collapsed": false,
         "children": [
           {
             "id": "node-1796380666529-604",
             "name": "سليمان",
             "role": "الحفيد",
             "themeIndex": 2,
-            "collapsed": true,
+            "collapsed": false,
             "children": [
               {
                 "id": "node-1796380678645-65",
                 "name": "عيسى",
                 "role": "ابن الحفيد",
                 "themeIndex": 3,
-                "collapsed": true,
+                "collapsed": false,
                 "children": [
                   {
                     "id": "node-1796380693619-209",
                     "name": "درهم",
                     "role": "الجيل الذكوري (5)",
                     "themeIndex": 4,
-                    "collapsed": true,
+                    "collapsed": false,
                     "children": [
                       {
                         "id": "node-1796380699346-489",
                         "name": "رشيد",
                         "role": "الجيل الذكوري (6)",
                         "themeIndex": 3,
-                        "collapsed": true,
+                        "collapsed": false,
                         "children": [
                           {
                             "id": "node-1796380706230-283",
