@@ -46,7 +46,7 @@
                             "id": "node-1796380706230-283",
                             "name": "مرجع",
                             "role": "الجيل الذكوري (7)",
-                            "themeIndex": 2,
+                            "themeIndex": 4,
                             "collapsed": true,
                             "children": [
                               {
@@ -1715,7 +1715,7 @@
                             "name": "علي",
                             "role": "الجيل الذكوري (7)",
                             "note": "",
-                            "themeIndex": 4,
+                            "themeIndex": 0,
                             "collapsed": false,
                             "children": []
                           },
@@ -1724,7 +1724,7 @@
                             "name": "مطلق",
                             "role": "الجيل الذكوري (7)",
                             "note": "",
-                            "themeIndex": 4,
+                            "themeIndex": 0,
                             "collapsed": false,
                             "children": []
                           }
