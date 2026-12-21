@@ -46,22 +46,22 @@
                             "id": "node-1796380706230-283",
                             "name": "مرجع",
                             "role": "الجيل الذكوري (7)",
-                            "themeIndex": 4,
+                            "themeIndex": 0,
                             "collapsed": false,
                             "children": [
                               {
                                 "id": "node-1796380716648-160",
                                 "name": "محمد",
                                 "role": "الجيل الذكوري (8)",
-                                "themeIndex": 1,
-                                "collapsed": false,
+                                "themeIndex": 3,
+                                "collapsed": true,
                                 "children": [
                                   {
                                     "id": "node-1796380728416-82",
                                     "name": "علي",
                                     "role": "الجيل الذكوري (9)",
-                                    "themeIndex": 3,
-                                    "collapsed": false,
+                                    "themeIndex": 4,
+                                    "collapsed": true,
                                     "children": [
                                       {
                                         "id": "node-1796381241496-0-442",
@@ -1657,7 +1657,7 @@
                                     "name": "ال مسفر",
                                     "role": "الجيل الذكوري (9)",
                                     "note": "",
-                                    "themeIndex": 0,
+                                    "themeIndex": 4,
                                     "collapsed": false,
                                     "children": []
                                   },
@@ -1666,7 +1666,7 @@
                                     "name": "ال مرزوق",
                                     "role": "الجيل الذكوري (9)",
                                     "note": "",
-                                    "themeIndex": 1,
+                                    "themeIndex": 4,
                                     "collapsed": false,
                                     "children": []
                                   },
@@ -1700,8 +1700,8 @@
                                 ]
                               },
                               {
-                                "id": "node-1797520290378-631",
-                                "name": "زايد",
+                                "id": "node-1797864354830-134",
+                                "name": "علي",
                                 "role": "الجيل الذكوري (8)",
                                 "note": "",
                                 "themeIndex": 3,
@@ -1712,10 +1712,10 @@
                           },
                           {
                             "id": "node-1796916870335-80",
-                            "name": "علي",
+                            "name": "زايد",
                             "role": "الجيل الذكوري (7)",
                             "note": "",
-                            "themeIndex": 0,
+                            "themeIndex": 4,
                             "collapsed": false,
                             "children": []
                           },
@@ -1724,7 +1724,7 @@
                             "name": "مطلق",
                             "role": "الجيل الذكوري (7)",
                             "note": "",
-                            "themeIndex": 0,
+                            "themeIndex": 4,
                             "collapsed": false,
                             "children": []
                           }
@@ -1738,8 +1738,7 @@
           }
         ]
       }
-    ],
-    "note": "شجرة سالم 01"
+    ]
   },
-  "treeShape": "bottomup"
+  "treeShape": "topdown"
 }
