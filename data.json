@@ -608,7 +608,7 @@
                                             "name": "مهدي",
                                             "role": "الجيل الذكوري (11)",
                                             "themeIndex": 0,
-                                            "collapsed": true,
+                                            "collapsed": false,
                                             "children": [
                                               {
                                                 "id": "node-1796913546802-531",
@@ -626,7 +626,7 @@
                                             "name": "هادي",
                                             "role": "الجيل الذكوري (11)",
                                             "themeIndex": 3,
-                                            "collapsed": true,
+                                            "collapsed": false,
                                             "children": [
                                               {
                                                 "id": "node-1796913569144-857",
